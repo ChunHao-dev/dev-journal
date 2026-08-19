@@ -1,3 +1,5 @@
+
+
 # dev-journal
 
 個人技術學習筆記與開發紀錄。
@@ -55,7 +57,7 @@
 #### Knowledge Base
 - [openab-gbrain-transcribe-pipeline.md](docs/en/openab-gbrain-transcribe-pipeline.md) - openAB + Tailscale + Local Transcription + gbrain: Zero-API-Cost Video Knowledge Pipeline
 
-### agent-browser
+### agent-browser (English)
 
 #### Bug Fixes
 - [agent-browser-cdp-discarded-tab-hang-fix.md](docs/en/agent-browser-cdp-discarded-tab-hang-fix.md) - agent-browser CDP Connection Bug Fix: Memory Saver Frozen Tabs Cause Hang
